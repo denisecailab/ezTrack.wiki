@@ -1,1 +1,0 @@
-We have most extensively tested ezTrack using Google Chrome.  Some issues have been found with Internet Explorer and we recommend that it be avoided when usng ezTrack.
