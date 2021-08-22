@@ -6,5 +6,10 @@
 
 **Modules**
 
-* [Location Tracking] 
-* [Freeze Analysis]
+* [Location Tracking](https://github.com/denisecailab/ezTrack/wiki/Location-Tracking) 
+* [Freeze Analysis](https://github.com/denisecailab/ezTrack/wiki/Freeze-Analysis) 
+
+**Miscellaneous**
+
+* [Resources]
+* [Why Conda?]
