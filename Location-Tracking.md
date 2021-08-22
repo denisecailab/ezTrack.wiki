@@ -6,5 +6,3 @@ The location tracking module allows for the analysis of a single animal's locati
 2. Once you are comfortable with parameters, use **LocationTracking_Batch.ipynb** on a whole folder of videos.
 
 **Note:** LocationTracking_Functions.py must be in the same folder as LocationTracking_Individual.ipynb and LocationTracking_Batch.ipynb in order for them to work.
-
-[[https://github.com/DeniseCaiLab/ezTrack/master/Images/LocationTracking_Schematic.pngf|alt=lc_schematic]]
