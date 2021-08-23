@@ -4,3 +4,5 @@
 3. Once you are comfortable with parameters, use **FreezeAnalysis_BatchProcess.ipynb** on a whole folder of videos.
 
 **Note:** FreezeAnalysis_Functions.py must be in the same folder as FreezeAnalysis_individual.ipynb and FreezeAnalysis_BatchProcess.ipynb in order for them to work.
+
+![fz_schematic](https://github.com/denisecailab/ezTrack/blob/master/Images/FreezeAnalysis_Schematic.png)
