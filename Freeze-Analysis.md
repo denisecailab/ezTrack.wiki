@@ -7,5 +7,5 @@ The freeze analysis module allows the user to automatically score an animal's mo
 2. Process several individual behavior videos with **FreezeAnalysis_Individual.ipynb**.  This will allow extensive visualization of results in order to ensure confidence in selected parameters. 
 3. Once you are comfortable with parameters, use **FreezeAnalysis_BatchProcess.ipynb** on a whole folder of videos.
 
-**Note:** FreezeAnalysis_Functions.py must be in the same folder as FreezeAnalysis_individual.ipynb and FreezeAnalysis_BatchProcess.ipynb in order for them to work.
-
+### For a step-by-step guide to using ezTrack's Freeze Analysis Module, see:
+[Pennington ZT, Diego KS, Francisco TR, LaBanca AR, Lamsifer SI, Liobimova O, Shuman T, Cai DJ (2021).  ezTrack – A step by step by step guide to behavior tracking. *Current Protocols in Neuroscience*, 1(10):e255.](https://currentprotocols.onlinelibrary.wiley.com/doi/10.1002/cpz1.255)
