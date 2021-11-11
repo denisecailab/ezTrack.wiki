@@ -1,7 +1,7 @@
 # Installation and Package Requirements
 The iPython scripts included in this repository require the following packages to be installed in your Conda environment:
 
-1. [Download and install Miniconda/Conda](https://conda.io/miniconda.html).  Download version with Python 3.7.  The ‘.pkg’ installer is likely easier for those unfamiliar with coding. See below for an explanation of Conda.
+1. [Download and install Miniconda/Conda](https://conda.io/miniconda.html).  Download version with the latest Python version.  The ‘.pkg’ installer is likely easier for those unfamiliar with coding. See below for an explanation of Conda.
 
 2. Create the ezTrack Conda environment:
 
