@@ -11,5 +11,5 @@
 
 **Miscellaneous**
 
-* [Publications](https://github.com/denisecailab/ezTrack/wiki/Publications)
+* [Publications](https://github.com/denisecailab/ezTrack/wiki/ezTrack-Publications)
 * [Why Conda?](https://github.com/denisecailab/ezTrack/wiki/Why-Conda%3F)
