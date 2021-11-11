@@ -1,5 +1,3 @@
-# ezTrack Publication
-
 ### For the original description and validation of ezTrack, as well as instructional videos see:
 [Pennington ZT, Dong Z, Feng Y, Vetere LM, Page-Harley L, Shuman T, Cai DJ (2019). ezTrack: An open-source video analysis pipeline for the investigation of animal behavior. *Scientific Reports*, 9(1): 19979.](https://www.nature.com/articles/s41598-019-56408-9)
 
