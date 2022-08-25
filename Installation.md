@@ -13,3 +13,11 @@ The iPython scripts included in this repository require the following packages t
     c. The ezTrack Conda Environment is now installed.
 
 3. From the ezTrack github page, download all files onto your computer. On the main page of the repository, click the button to ‘Clone or download’, and download the zip folder onto your hard drive (don't forget to unzip the folder). The unzipped folder is called ezTrack-master and contains all files necessary to run ezTrack.  Alternatively, use git commands if you are familiar with them (`git clone https://github.com/DeniseCaiLab/ezTrack.git`)
+
+
+# Uninstalling ezTrack
+
+If you need to uninstall the ezTrack environment (e.g., in order to re-install with updated packages, or because something went wrong during installation), you can do so by entering the following in the Terminal/Anaconda Prompt:
+```
+conda remove --name ezTrack --all
+```
