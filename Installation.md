@@ -8,7 +8,7 @@ The iPython scripts included in this repository require the following packages t
     a. For OSX/Linux Users, open Terminal on your computer. If using Windows, open Anaconda Prompt.
     
     b. Copy the following command into Terminal/AnacondaPrompt, and then hit enter: 
-`conda create -y -n ezTrack -c conda-forge python=3.8 pandas=1.3.2 matplotlib numpy=1.22.3 opencv=4.5.3 jupyter=1.0.0 holoviews=1.14.5 scipy=1.7.1 scikit-learn=0.24.2 bokeh=2.3.3 jinja2=3.0.3 pyviz_comms=2.1.0 tqdm`
+`conda create -y -n ezTrack -c conda-forge python=3.9.16 jupyter=1.0.0 numpy=1.24 scipy=1.11.1 pandas=2.0.3 opencv=4.7.0 holoviews=1.15.0 bokeh=2.4.0 pyviz_comms=2.1 jinja2=3.1.2 scikit-learn=1.3.0 matplotlib=3.7.2 tqdm=4.65.0`
         
     c. The ezTrack Conda Environment is now installed.
 
